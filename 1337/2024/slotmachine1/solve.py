@@ -56,7 +56,7 @@ def p(_data):
     return p32(_data, endian = 'little')
 
 chall = conn()
-libc.srand(libc.time(0) + 1)
+libc.srand(libc.time(0) + (1 if _mode == 3 else 0)) #+1 only for the remote server
 def _send(_rgx, _data):
     chall.sendafter(_rgx, _data)
 

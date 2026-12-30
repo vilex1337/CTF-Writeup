@@ -3,7 +3,8 @@
 compile() {
     gcc -o ./fs/exp exp.c --static ; 
     cd ./fs ;
-    COMPRESS ;
+    mkdir -p home/ctf ;
+    find . -print0 | cpio -o --format=newc --null --owner=root > ../initramfs.cpio.gz ;
     cd .. 
 }
 

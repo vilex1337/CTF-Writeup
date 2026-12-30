@@ -18,14 +18,14 @@ cmd = '''
     continue
 '''
 
-_option = {'run' : process(_path), 
-           'exp' : remote(add, port, ssl = True)}
+_option = {'run' : lambda: process(_path), 
+           'exp' : lambda: remote(add, port, ssl = True)}
 
 def conn():
     if(len(sys.argv) == 1):
         return gdb.debug(_path, cmd)
     else:
-        return _option[sys.argv[1]]
+        return _option[sys.argv[1]]()
 
 chall = conn()
 context.log_level = 'debug'

@@ -14,13 +14,13 @@ cmd = '''
     continue
 '''
 
-_option = {'run' : process(_path), 
-           'exp' : remote(add, port)}
+_option = {'run' : lambda: process(_path), 
+           'exp' : lambda: remote(add, port)}
 
 def conn():
     if(len(sys.argv) == 1):
         return gdb.debug(_path, cmd)
-    return _option[sys.argv[1]]
+    return _option[sys.argv[1]]()
 
 def p(_data):
     return p64(_data, endian = 'little')
