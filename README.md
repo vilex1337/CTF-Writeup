@@ -7,6 +7,13 @@ the challenge files.
 The scripts use [pwntools](https://github.com/Gallopsled/pwntools). Some exploits depend on random addresses,
 so if a run fails, try again.
 
+## HackTheon Sejong 2026
+
+| Challenge | Category | Topics |
+|---|---|---|
+| [even_made](<hacktheon/2026/even_made>) | pwn | restricted shellcode, seccomp, exit-signal side channel |
+| [immutable](<hacktheon/2026/immutable>) | pwn | stack overflow, overwriting a local variable |
+
 ## Cyber League 2026 Major
 
 Not solved during the contest, tested on a local copy.
@@ -18,13 +25,6 @@ Not solved during the contest, tested on a local copy.
 | [greenhouse-monitor](<cyberleague/2026/greenhouse-monitor>) | pwn | stack overflow, canary leak, ROP |
 | [synthesizer-rack](<cyberleague/2026/synthesizer-rack>) | pwn | type confusion, arbitrary read and write |
 | [vinyl-scratch](<cyberleague/2026/vinyl-scratch>) | pwn | format string, function pointer overwrite |
-
-## HackTheon Sejong 2026
-
-| Challenge | Category | Topics |
-|---|---|---|
-| [even_made](<hacktheon/2026/even_made>) | pwn | restricted shellcode, seccomp, exit-signal side channel |
-| [immutable](<hacktheon/2026/immutable>) | pwn | stack overflow, overwriting a local variable |
 
 ## WannaGame Championship 2024
 
