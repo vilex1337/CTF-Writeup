@@ -1,6 +1,6 @@
 # bankplusplus
 
-**LakeCTF 2024 Quals** · pwn · heap overflow, type confusion, fake vtable
+**LakeCTF Quals, 2024** · pwn · heap overflow, type confusion, fake vtable
 
 Protections: Full RELRO, canary, NX, PIE (glibc 2.35)
 

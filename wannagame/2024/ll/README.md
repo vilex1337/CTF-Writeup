@@ -1,6 +1,6 @@
 # ll
 
-**WannaGame Championship 2024** · pwn · uninitialized pointer, use after free, tcache poisoning, exit handlers
+**WannaGame Championship, 2024** · pwn · uninitialized pointer, use after free, tcache poisoning, exit handlers
 
 Protections: Full RELRO, canary, NX, PIE (glibc 2.39)
 
@@ -40,6 +40,5 @@ only when a node is added, not when it is viewed or edited.
 7. Ask for name index 6. The program prints `Invalid index` and calls `exit(-1)`, which runs the handler.
 
 ## Run it
-`python3 solve.py local` gives a shell if the thread block is mapped right below libc, as step 5 expects. A
-kernel that aligns libc to 2 MB breaks this distance. There, run it from a tmpfs mounted with `huge=never`
-(inside `unshare -Urm` this does not need root).
+Step 5 needs the thread block right below libc. On a normal disk this is no longer true since Linux 5.18, so start
+the exploit from the root of the repo with `./run_local.sh wannagame/2024/ll python3 solve.py local`.

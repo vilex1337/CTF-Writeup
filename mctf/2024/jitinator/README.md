@@ -1,6 +1,6 @@
 # jitinator
 
-**M\*CTF 2024 Quals** · pwn · JIT compiler, code generation bugs, RWX memory
+**M\*CTF Quals, 2024** · pwn · JIT compiler, code generation bugs, RWX memory
 
 Protections: Partial RELRO, no canary, NX, PIE
 

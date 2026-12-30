@@ -1,6 +1,6 @@
 # greenhouse-monitor
 
-**Cyber League 2026 Major** · pwn · stack overflow, canary leak, ROP
+**Cyber League Major, 2026** · pwn · stack overflow, canary leak, ROP
 
 Protections: Full RELRO, canary, NX, PIE
 

@@ -1,6 +1,6 @@
 # immutable
 
-**HackTheon Sejong 2026** · pwn · stack overflow, overwriting a local variable
+**HackTheon Sejong, 2026** · pwn · stack overflow, local variable overwrite
 
 Protections: Full RELRO, canary, NX, PIE
 

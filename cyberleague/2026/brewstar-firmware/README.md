@@ -1,6 +1,6 @@
 # brewstar-firmware
 
-**Cyber League 2026 Major** · pwn · heap overflow, tcache poisoning, House of Apple 2
+**Cyber League Major, 2026** · pwn · heap overflow, tcache poisoning, House of Apple 2
 
 Protections: Full RELRO, canary, NX, PIE
 

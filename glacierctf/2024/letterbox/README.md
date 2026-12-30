@@ -1,6 +1,6 @@
 # letterbox
 
-**GlacierCTF 2024** · pwn, web · use after free, filter bypass, server-side template injection
+**GlacierCTF, 2024** · pwn, web · use after free, filter bypass, server-side template injection
 
 Protections (`main`): Full RELRO, canary, NX, PIE
 

@@ -1,6 +1,6 @@
 # vinyl-scratch
 
-**Cyber League 2026 Major** · pwn · format string, function pointer overwrite
+**Cyber League Major, 2026** · pwn · format string, function pointer overwrite
 
 Protections: Full RELRO, canary, NX, PIE
 

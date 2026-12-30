@@ -1,6 +1,6 @@
 # bopity
 
-**ImaginaryCTF 2024** · pwn · stack pivot, SROP, GOT overwrite
+**ImaginaryCTF, 2024** · pwn · stack pivot, SROP, GOT overwrite
 
 Protections: Partial RELRO, no canary, NX, no PIE
 

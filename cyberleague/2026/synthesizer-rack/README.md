@@ -1,6 +1,6 @@
 # synthesizer-rack
 
-**Cyber League 2026 Major** · pwn · type confusion, arbitrary read and write
+**Cyber League Major, 2026** · pwn · type confusion, arbitrary read and write
 
 Protections: Full RELRO, canary, NX, PIE
 

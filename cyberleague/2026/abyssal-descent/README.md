@@ -1,6 +1,6 @@
 # abyssal-descent
 
-**Cyber League 2026 Major** · pwn · use after free, vtable overwrite, ROP under seccomp
+**Cyber League Major, 2026** · pwn · use after free, vtable overwrite, ROP under seccomp
 
 Protections: Full RELRO, canary, NX, PIE
 

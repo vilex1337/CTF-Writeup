@@ -1,6 +1,6 @@
 # rev-grip
 
-**AKASEC CTF 2024** · reversing · anti-debugging, packed code, XOR
+**AKASEC CTF, 2024** · reversing · anti-debugging, packed code, XOR
 
 Protections: Partial RELRO, canary, NX, PIE (stripped)
 

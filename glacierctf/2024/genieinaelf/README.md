@@ -1,6 +1,6 @@
 # genieinaelf
 
-**GlacierCTF 2024** · pwn · arbitrary byte write, /proc/self/mem
+**GlacierCTF, 2024** · pwn · arbitrary byte write, /proc/self/mem
 
 Protections: Full RELRO, canary, NX, PIE (glibc 2.39)
 

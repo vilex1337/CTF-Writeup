@@ -1,6 +1,6 @@
 # setjmp
 
-**HITCON CTF 2024 Quals** · pwn · use after free, tcache double free, `__free_hook`
+**HITCON CTF Quals, 2024** · pwn · use after free, tcache double free, `__free_hook`
 
 Protections: Full RELRO, canary, NX, PIE (glibc 2.31)
 

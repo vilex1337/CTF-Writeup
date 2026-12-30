@@ -1,6 +1,6 @@
 # backup_power
 
-**UIUCTF 2024** · pwn · MIPS, stack overflow, return address check
+**UIUCTF, 2024** · pwn · MIPS, stack overflow, return address check
 
 **Not solved yet.** This page describes the challenge and how far `solve.py` gets.
 

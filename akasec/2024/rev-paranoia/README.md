@@ -1,6 +1,6 @@
 # rev-paranoia
 
-**AKASEC CTF 2024** · reversing · weak PRNG seed, XOR stream
+**AKASEC CTF, 2024** · reversing · weak PRNG seed, XOR stream
 
 Protections: Partial RELRO, no canary, NX, PIE
 

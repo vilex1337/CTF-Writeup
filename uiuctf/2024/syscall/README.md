@@ -1,6 +1,6 @@
 # syscall
 
-**UIUCTF 2024** · pwn · shellcode, seccomp filter bypass
+**UIUCTF, 2024** · pwn · shellcode, seccomp filter bypass
 
 Protections: Full RELRO, canary, PIE, executable stack
 

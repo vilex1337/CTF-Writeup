@@ -1,6 +1,6 @@
 # vds
 
-**M\*CTF 2024 Quals** · pwn · shellcode, seccomp blacklist bypass, `openat2`
+**M\*CTF Quals, 2024** · pwn · shellcode, seccomp blacklist bypass, `openat2`
 
 Protections: Partial RELRO, no canary, NX, PIE
 

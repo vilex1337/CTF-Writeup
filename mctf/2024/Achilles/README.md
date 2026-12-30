@@ -1,6 +1,6 @@
 # Achilles
 
-**M\*CTF 2024 Quals** · python jail · `eval`, Unicode identifiers
+**M\*CTF Quals, 2024** · python jail · `eval`, Unicode identifiers
 
 ## Challenge
 `chall.py` asks for the name of a function and calls it with `eval`. `retreat()` prints a quote. `conquer()`

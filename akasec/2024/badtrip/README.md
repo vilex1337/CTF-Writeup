@@ -1,6 +1,6 @@
 # badtrip
 
-**AKASEC CTF 2024** · pwn · shellcode, byte filter bypass, thread-local storage
+**AKASEC CTF, 2024** · pwn · shellcode, byte filter bypass, thread-local storage
 
 Protections: Full RELRO, canary, NX, PIE (glibc 2.38)
 

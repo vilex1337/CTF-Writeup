@@ -1,6 +1,6 @@
 # imgstore
 
-**ImaginaryCTF 2024** · pwn · format string, return address overwrite, one_gadget
+**ImaginaryCTF, 2024** · pwn · format string, return address overwrite, one_gadget
 
 Protections: Full RELRO, canary, NX, PIE
 

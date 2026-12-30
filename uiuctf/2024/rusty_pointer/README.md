@@ -1,6 +1,6 @@
 # rusty_pointer
 
-**UIUCTF 2024** · pwn · Rust, use after free, tcache poisoning, `__free_hook`
+**UIUCTF, 2024** · pwn · Rust, use after free, tcache poisoning, `__free_hook`
 
 Protections: Full RELRO, no canary, NX, PIE (glibc 2.31)
 

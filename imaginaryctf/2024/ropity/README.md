@@ -1,6 +1,6 @@
 # ropity
 
-**ImaginaryCTF 2024** · pwn · stack overflow, stack pivot, GOT overwrite
+**ImaginaryCTF, 2024** · pwn · stack overflow, stack pivot, GOT overwrite
 
 Protections: Partial RELRO, no canary, NX, no PIE
 

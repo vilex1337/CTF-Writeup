@@ -1,6 +1,6 @@
 # pwnymalloc
 
-**UIUCTF 2024** · pwn · custom heap allocator, fake chunk, overlapping chunks
+**UIUCTF, 2024** · pwn · custom heap allocator, fake chunk, overlapping chunks
 
 Protections: Full RELRO, canary, NX, PIE
 

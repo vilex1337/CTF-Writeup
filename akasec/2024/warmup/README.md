@@ -1,6 +1,6 @@
 # warmup
 
-**AKASEC CTF 2024** · pwn · stack overflow, stack pivot, ROP
+**AKASEC CTF, 2024** · pwn · stack overflow, stack pivot, ROP
 
 Protections: Partial RELRO, no canary, NX, no PIE (glibc 2.39)
 

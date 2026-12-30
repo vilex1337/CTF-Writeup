@@ -1,6 +1,6 @@
 # yapping
 
-**AKASEC CTF 2024** · pwn · stack overflow, loop counter overwrite, frame pointer control
+**AKASEC CTF, 2024** · pwn · stack overflow, loop counter overwrite, frame pointer control
 
 Protections: No RELRO, no canary, NX, no PIE (static binary, no libc)
 

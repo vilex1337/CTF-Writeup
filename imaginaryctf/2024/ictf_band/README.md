@@ -1,6 +1,6 @@
 # ictf_band
 
-**ImaginaryCTF 2024** · pwn · stack overflow, stack data leak, one_gadget
+**ImaginaryCTF, 2024** · pwn · stack overflow, stack data leak, one_gadget
 
 Protections: Full RELRO, no canary, NX, PIE
 
@@ -36,6 +36,10 @@ second read is used as a plain overflow of the return address.
    binary's data page, then `pop r12; pop r13; ret`, two zeros, and a one_gadget (libc + 0xebce2).
 
 ## Run it
-`python3 solve.py run`. Step 1 assumes that ld.so is mapped 0x22b000 bytes above libc. That is true on Linux
-5.15 and 6.1. It fails on 7.4, which aligns libc to 2 MB, so the distance changes on every run. If a leaked
-address contains a zero or newline byte, the leak is cut short; run it again.
+`python3 solve.py run`. If a leaked address contains a zero or newline byte, the leak is cut short; run it again.
+
+Step 1 assumes that the loader is mapped 0x22b000 bytes above libc. Two newer kernels changed this distance:
+- Since Linux 5.18, libc is aligned to 2 MB when it is on a normal disk. To avoid this, start the exploit from the root
+  of the repo with `./run_local.sh imaginaryctf/2024/ictf_band python3 solve.py run`.
+- Since Linux 6.9, the vDSO is mapped between libc and the loader. On Linux 7.4 this adds 0x8000 bytes, so change
+  `0x231040` in the script to `0x239040`.

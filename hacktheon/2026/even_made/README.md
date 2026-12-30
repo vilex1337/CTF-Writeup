@@ -1,6 +1,6 @@
 # even_made
 
-**HackTheon Sejong 2026** · pwn · restricted shellcode, seccomp, exit-signal side channel
+**HackTheon Sejong, 2026** · pwn · restricted shellcode, seccomp, exit-signal side channel
 
 Protections: Full RELRO, no canary, NX, PIE
 

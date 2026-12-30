@@ -1,6 +1,6 @@
 # profcom
 
-**WannaGame Championship 2024** · pwn · shellcode, seccomp denylist, thread-local storage
+**WannaGame Championship, 2024** · pwn · shellcode, seccomp denylist, thread-local storage
 
 Protections: Full RELRO, canary, NX, PIE
 

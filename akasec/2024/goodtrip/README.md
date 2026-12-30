@@ -1,6 +1,6 @@
 # goodtrip
 
-**AKASEC CTF 2024** · pwn · shellcode, byte filter bypass, GOT
+**AKASEC CTF, 2024** · pwn · shellcode, byte filter bypass, GOT
 
 Protections: Full RELRO, no canary, NX, no PIE
 

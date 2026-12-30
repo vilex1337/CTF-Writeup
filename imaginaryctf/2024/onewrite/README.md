@@ -1,6 +1,6 @@
 # onewrite
 
-**ImaginaryCTF 2024** · pwn · arbitrary write, libc GOT, pointer guard, exit handlers
+**ImaginaryCTF, 2024** · pwn · arbitrary write, libc GOT, pointer guard, exit handlers
 
 Protections: Full RELRO, canary, NX, PIE
 
@@ -32,8 +32,5 @@ Partial RELRO, so its own GOT is writable.
 4. Point the `strlen` entry at `exit`. The next `puts` calls `exit`, which runs the fake handler.
 
 ## Run it
-`python3 solve.py run` gives a shell with the local `vuln_patched`.
-
-Step 2 needs thread-local storage right below libc. That is true on Linux 5.15 and 6.1. It fails on 7.4, which
-aligns libc to 2 MB. There, run it from a tmpfs mounted with `huge=never` (inside `unshare -Urm` this does not
-need root).
+Step 2 needs thread-local storage right below libc. On a normal disk this is no longer true since Linux 5.18, so
+start the exploit from the root of the repo with `./run_local.sh imaginaryctf/2024/onewrite python3 solve.py run`.

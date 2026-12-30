@@ -1,6 +1,6 @@
 # oneshot
 
-**M\*CTF 2024 Quals** · pwn · arbitrary write, return address overwrite, ROP with `gets`
+**M\*CTF Quals, 2024** · pwn · arbitrary write, return address overwrite, ROP with `gets`
 
 Protections: Full RELRO, canary, NX, no PIE
 

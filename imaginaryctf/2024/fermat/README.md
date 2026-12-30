@@ -1,6 +1,6 @@
 # fermat
 
-**ImaginaryCTF 2024** · pwn · format string, partial return address overwrite, one_gadget
+**ImaginaryCTF, 2024** · pwn · format string, partial return address overwrite, one_gadget
 
 Protections: Full RELRO, no canary, NX, PIE
 
